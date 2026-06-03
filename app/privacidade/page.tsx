@@ -183,7 +183,8 @@ export default function PrivacidadePage() {
 
       <footer className="bg-gray-950 text-gray-400 text-center py-6 mt-16 text-xs">
         <p>
-          &copy; {new Date().getFullYear()} LembraApp — BACAMART 51.320.382/0001-71
+          LembraApp é um produto da Bacamart Gestão Administrativa Ltda.
+          CNPJ: 51.320.382/0001-71
         </p>
       </footer>
     </div>

@@ -701,18 +701,30 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-            <p>
-              &copy; {new Date().getFullYear()} LembraApp. Todos os direitos
-              reservados.
+          <div className="border-t border-gray-800 pt-8 text-xs">
+            <p className="mb-4 text-gray-300">
+              LembraApp é um produto da Bacamart Gestão Administrativa Ltda.
+              CNPJ: 51.320.382/0001-71
             </p>
-            <div className="flex items-center gap-4">
-              <Link href="/termos" className="hover:text-green-400 transition-colors">
-                Termos de Uso
-              </Link>
-              <Link href="/privacidade" className="hover:text-green-400 transition-colors">
-                Privacidade
-              </Link>
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <p>
+                &copy; {new Date().getFullYear()} LembraApp. Todos os direitos
+                reservados.
+              </p>
+              <div className="flex items-center gap-4">
+                <Link
+                  href="/termos"
+                  className="hover:text-green-400 transition-colors"
+                >
+                  Termos de Uso
+                </Link>
+                <Link
+                  href="/privacidade"
+                  className="hover:text-green-400 transition-colors"
+                >
+                  Política de Privacidade
+                </Link>
+              </div>
             </div>
           </div>
         </div>
